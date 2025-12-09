@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "woolfilestorage",
+	"version": "1.0",
+	"name": "WoolFileStorage",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"XiaMo"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/woolfilestorage/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "com.xiamo.WoolFileStorage",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"mixins": [
+		"woolfilestorage.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
